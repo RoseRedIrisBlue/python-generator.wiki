@@ -79,7 +79,7 @@ Dr. Kevin Browne:
 * The client who will be overseeing the project and guiding design and development decisions
  
 The Development Team:
-* Afzal Chishti, Aabrar Rahman, Razi Syed, Razi Syed
+* Afzal Chishti, Aabrar Rahman, Razi Syed
 * The individuals responsible for gathering requirements; designing, developing and documenting the solution; conducting internal and external testing; and prototyping and demoing the application
 
 The Target User:
@@ -442,7 +442,7 @@ Below are some of the tools that will be used throughout the project.
 | **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Logout.jsx |
 ### 3.2.1 Requirements Out of Scope
 
-| ID:FR-18 | Type: Functional|
+| ID:FR-86 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Aabrar Rahman |
 | **Description:** | The system must be able to retrieve the user’s information on the profile screen. |
@@ -802,7 +802,7 @@ The main cost would entail the price of hosting the site. In addition, there wil
 | Problem set Part 1 | Oct-24 | Create a database and add problems to it as well as their solutions |
 | Prototype | Oct-28 | Develop basic working demo with a couple of problems and problem page |
 | Concept Map Part 1 | Nov-8 | Define the concept map structure and add some basic concepts to it |
-| Design | Nov-18 | Complete home page with links to get to problems page |
+| Design | Nov-86 | Complete home page with links to get to problems page |
 | Problem difficulty assessment Revision 1 | Nov-26 | Create an algorithm for assessing the difficulty of problem |
 | Prototype 2.0 | TBA | Develop a home page with problems that have a difficulty level|
 | Account login | Dec-30 | Backend and frontend complete to allow users to login |
